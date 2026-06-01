@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos\\ActividadNET\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|c:\\proyectos\\actividadnet\\actividad\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\perfil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\perfil\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\perfil\\cambiarclave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\perfil\\cambiarclave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|c:\\proyectos\\actividadnet\\actividad\\controllers\\perfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\controllers\\perfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|c:\\proyectos\\actividadnet\\actividad\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\solicitud\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\solicitud\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\content\\solicitudes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\content\\solicitudes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\scripts\\solicitudes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\scripts\\solicitudes.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|C:\\Proyectos\\ActividadNET\\actividad\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FA40F21C-A3FA-4E9D-B631-A18D0CFEE070}|Actividad\\Actividad.csproj|solutionrelative:actividad\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CambiarClave.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Perfil\\CambiarClave.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Perfil\\CambiarClave.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Perfil\\CambiarClave.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Perfil\\CambiarClave.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:28:35.188Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Actividad\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Actividad\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T00:30:48.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:29:12.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:17:56.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Solicitud\\Crear.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Solicitud\\Crear.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Solicitud\\Crear.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Solicitud\\Crear.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:29:40.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Perfil\\Index.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Perfil\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Perfil\\Index.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Perfil\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:29:00.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PerfilController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Controllers\\PerfilController.cs",
+              "RelativeDocumentMoniker": "Actividad\\Controllers\\PerfilController.cs",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Controllers\\PerfilController.cs",
+              "RelativeToolTip": "Actividad\\Controllers\\PerfilController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwEYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T00:18:39.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Usuarios\\Index.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Usuarios\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Usuarios\\Index.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Usuarios\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:29:53.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "solicitudes.js",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Scripts\\solicitudes.js",
+              "RelativeDocumentMoniker": "Actividad\\Scripts\\solicitudes.js",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Scripts\\solicitudes.js",
+              "RelativeToolTip": "Actividad\\Scripts\\solicitudes.js",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAYwKUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-31T21:44:09.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:28:22.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:29:26.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "solicitudes.css",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Content\\solicitudes.css",
+              "RelativeDocumentMoniker": "Actividad\\Content\\solicitudes.css",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Content\\solicitudes.css",
+              "RelativeToolTip": "Actividad\\Content\\solicitudes.css",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAuwJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-31T22:00:53.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Actividad\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Actividad\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T21:30:04.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Actividad\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Actividad\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAQwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T21:08:18.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Proyectos\\ActividadNET\\Actividad\\Web.config",
+              "RelativeDocumentMoniker": "Actividad\\Web.config",
+              "ToolTip": "C:\\Proyectos\\ActividadNET\\Actividad\\Web.config",
+              "RelativeToolTip": "Actividad\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-31T21:08:04.753Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

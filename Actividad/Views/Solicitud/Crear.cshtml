@@ -1,0 +1,134 @@
+﻿@{
+    ViewBag.Title = "Solicitud de Soporte TI";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-soporte">
+
+    <div class="tarjeta">
+        <h2>Formulario de Solicitud de Soporte TI</h2>
+        <p class="descripcion">
+            Complete los datos del problema. La solicitud ser&aacute; enviada a la API
+            y quedar&aacute; registrada con estado <strong>Pendiente</strong>.
+        </p>
+
+        <form id="formSolicitud">
+
+            <div class="fila-dos">
+                <div class="grupo">
+                    <label for="nombreCompleto">Nombre completo *</label>
+                    <input type="text" id="nombreCompleto" value="@ViewBag.UsuarioNombre" required />
+                </div>
+                <div class="grupo">
+                    <label for="correo">Correo institucional *</label>
+                    <input type="email" id="correo" value="@ViewBag.UsuarioCorreo" required />
+                </div>
+            </div>
+
+            <div class="fila-dos">
+                <div class="grupo">
+                    <label for="areaSolicitanteId">&Aacute;rea solicitante *</label>
+                    <select id="areaSolicitanteId" required>
+                        <option value="">Seleccione un &aacute;rea</option>
+                        <option value="1">Administraci&oacute;n</option>
+                        <option value="2">Docencia</option>
+                        <option value="3">Laboratorio</option>
+                        <option value="4">Biblioteca</option>
+                        <option value="5">Direcci&oacute;n</option>
+                        <option value="6">Otro</option>
+                    </select>
+                </div>
+                <div class="grupo">
+                    <label for="tipoProblemaId">Tipo de problema *</label>
+                    <select id="tipoProblemaId" required>
+                        <option value="">Seleccione un tipo</option>
+                        <option value="1">Problema con computador</option>
+                        <option value="2">Problema con internet</option>
+                        <option value="3">Problema con software</option>
+                        <option value="4">Problema con impresora</option>
+                        <option value="5">Problema con cuenta institucional</option>
+                        <option value="6">Otro</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="fila-dos">
+                <div class="grupo">
+                    <label for="prioridadId">Prioridad *</label>
+                    <select id="prioridadId" required>
+                        <option value="">Seleccione prioridad</option>
+                        <option value="1">Baja</option>
+                        <option value="2">Media</option>
+                        <option value="3">Alta</option>
+                    </select>
+                </div>
+                <div class="grupo">
+                    <label for="fechaSolicitud">Fecha de solicitud *</label>
+                    <input type="date" id="fechaSolicitud" required />
+                </div>
+            </div>
+
+            <div class="grupo">
+                <label for="descripcion">Descripci&oacute;n del problema * (m&iacute;n. 10 caracteres)</label>
+                <textarea id="descripcion" required minlength="10" maxlength="500"
+                          placeholder="Describa el problema con detalle..."></textarea>
+                <span class="contador" id="contadorDesc">0 / 500</span>
+            </div>
+
+            <button type="submit" class="btn-principal">&#128228; Enviar solicitud</button>
+        </form>
+
+        <div id="mensaje" class="mensaje" role="alert"></div>
+    </div>
+
+    <div class="tarjeta" id="historial">
+        <div class="encabezado-tabla">
+            <h3>Historial de solicitudes</h3>
+            <button class="btn-secundario" onclick="cargarSolicitudes()">&#8635; Actualizar</button>
+        </div>
+
+        <div class="tabla-wrapper">
+            <table class="tabla" id="tablaSolicitudes">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>&Aacute;rea</th>
+                        <th>Tipo de problema</th>
+                        <th>Prioridad</th>
+                        <th>Descripci&oacute;n</th>
+                        <th>Fecha</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoTabla">
+                    <tr><td colspan="9" class="sin-datos">Cargando solicitudes...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div id="modalEstado" class="modal-overlay" style="display:none">
+    <div class="modal-caja">
+        <h4>Actualizar estado</h4>
+        <p>Solicitud ID: <strong id="modalId"></strong></p>
+        <select id="selectEstado">
+            <option value="1">Pendiente</option>
+            <option value="2">En proceso</option>
+            <option value="3">Resuelto</option>
+        </select>
+        <div class="modal-botones">
+            <button class="btn-principal" onclick="confirmarEstado()">Guardar</button>
+            <button class="btn-danger" onclick="cerrarModal()">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+@section scripts {
+    <script>
+        var apiUrl = window.location.origin + '/api/solicitudes';
+    </script>
+    <script src="@Url.Content("~/Scripts/solicitudes.js")"></script>
+}

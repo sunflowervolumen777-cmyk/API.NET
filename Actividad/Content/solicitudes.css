@@ -1,0 +1,156 @@
+/* solicitudes.css – TechHelp Soluciones TI */
+
+/* ── Variables ──────────────────────────────────────────────────── */
+:root {
+    --azul:      #1a3a5c;
+    --azul-claro:#2563eb;
+    --verde:     #16a34a;
+    --rojo:      #dc2626;
+    --amarillo:  #d97706;
+    --gris:      #6b7280;
+    --fondo:     #f1f5f9;
+    --borde:     #e2e8f0;
+    --radio:     8px;
+}
+
+body { background-color: var(--fondo); font-family: 'Segoe UI', sans-serif; }
+
+/* ── Layout principal ───────────────────────────────────────────── */
+.contenedor-soporte {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.tarjeta {
+    background: #fff;
+    border-radius: var(--radio);
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    padding: 28px 32px;
+}
+
+.tarjeta h2 { color: var(--azul); margin-top: 0; }
+.tarjeta h3 { color: var(--azul); margin-top: 0; }
+.descripcion { color: var(--gris); margin-bottom: 20px; }
+
+/* ── Formulario ─────────────────────────────────────────────────── */
+.grupo { display: flex; flex-direction: column; margin-bottom: 16px; }
+.grupo label { font-weight: 600; margin-bottom: 5px; color: #374151; font-size: .9rem; }
+.grupo input, .grupo select, .grupo textarea {
+    padding: 9px 12px;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    font-size: .95rem;
+    transition: border-color .2s;
+}
+.grupo input:focus, .grupo select:focus, .grupo textarea:focus {
+    outline: none;
+    border-color: var(--azul-claro);
+    box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+}
+.grupo textarea { min-height: 90px; resize: vertical; }
+.contador { font-size: .75rem; color: var(--gris); text-align: right; margin-top: 3px; }
+
+.fila-dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+/* ── Botones principales ────────────────────────────────────────── */
+.btn-principal {
+    background: var(--azul-claro);
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: var(--radio);
+    font-size: .95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s;
+}
+.btn-principal:hover { background: var(--azul); }
+
+.btn-secundario {
+    background: var(--fondo);
+    border: 1px solid var(--borde);
+    padding: 7px 14px;
+    border-radius: var(--radio);
+    cursor: pointer;
+    font-size: .85rem;
+    font-weight: 600;
+    color: var(--azul);
+    transition: background .2s;
+}
+.btn-secundario:hover { background: var(--borde); }
+
+.btn-danger {
+    background: var(--rojo);
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: var(--radio);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* ── Mensajes de éxito / error ──────────────────────────────────── */
+.mensaje { display:none; padding: 12px 16px; border-radius: var(--radio); margin-top: 14px; font-weight: 500; }
+.mensaje.exito  { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+.mensaje.error  { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+/* ── Tabla ──────────────────────────────────────────────────────── */
+.encabezado-tabla { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.tabla-wrapper { overflow-x: auto; }
+
+.tabla { width: 100%; border-collapse: collapse; font-size: .87rem; }
+.tabla th {
+    background: var(--azul);
+    color: #fff;
+    padding: 10px 12px;
+    text-align: left;
+    white-space: nowrap;
+}
+.tabla td { padding: 9px 12px; border-bottom: 1px solid var(--borde); vertical-align: middle; }
+.tabla tr:hover td { background: #f8fafc; }
+.sin-datos { text-align: center; color: var(--gris); padding: 24px !important; }
+
+/* ── Badges de estado ───────────────────────────────────────────── */
+.badge { padding: 3px 10px; border-radius: 999px; font-size: .78rem; font-weight: 600; }
+.badge-verde    { background: #dcfce7; color: #166534; }
+.badge-amarillo { background: #fef3c7; color: #92400e; }
+.badge-gris     { background: #f1f5f9; color: #374151; }
+
+/* ── Botones de acción en tabla ─────────────────────────────────── */
+.btn-accion { padding: 4px 9px; border-radius: 5px; border: none; cursor: pointer; font-size: .8rem; font-weight: 600; }
+.btn-editar  { background: #dbeafe; color: #1e40af; }
+.btn-editar:hover  { background: #bfdbfe; }
+.btn-eliminar { background: #fee2e2; color: #991b1b; }
+.btn-eliminar:hover { background: #fecaca; }
+
+/* ── Modal ──────────────────────────────────────────────────────── */
+.modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,.45);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 1000;
+}
+.modal-caja {
+    background: #fff;
+    border-radius: 10px;
+    padding: 28px 32px;
+    min-width: 300px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.2);
+}
+.modal-caja h4 { margin-top: 0; color: var(--azul); }
+.modal-caja select { width: 100%; margin: 10px 0 18px; padding: 8px; border-radius: var(--radio); border: 1px solid var(--borde); }
+.modal-botones { display: flex; gap: 10px; }
+
+/* ── Responsivo ─────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+    .fila-dos { grid-template-columns: 1fr; }
+    .tarjeta  { padding: 18px 16px; }
+}
+
+html {
+    scroll-behavior: smooth;
+}

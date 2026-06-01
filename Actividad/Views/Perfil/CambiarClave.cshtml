@@ -1,0 +1,46 @@
+﻿@model Actividad.Models.CambiarClaveViewModel
+@{
+    ViewBag.Title = "Cambiar Contraseña";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-soporte">
+    <div class="tarjeta" style="max-width:500px;">
+        <h2>Cambiar Contrase&ntilde;a</h2>
+
+        @using (Html.BeginForm("CambiarClave", "Perfil", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+
+            if (!ViewData.ModelState.IsValid)
+            {
+                <div class="mensaje error" style="display:block; margin-bottom:16px;">
+                    @Html.ValidationSummary(true)
+                </div>
+            }
+
+            <div class="grupo">
+                <label>Contrase&ntilde;a actual *</label>
+                @Html.PasswordFor(m => m.ClaveActual, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.ClaveActual, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="grupo">
+                <label>Nueva contrase&ntilde;a * (m&iacute;n. 6 caracteres)</label>
+                @Html.PasswordFor(m => m.ClaveNueva, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.ClaveNueva, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="grupo">
+                <label>Confirmar contrase&ntilde;a *</label>
+                @Html.PasswordFor(m => m.ConfirmarClave, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.ConfirmarClave, "", new { @class = "text-danger small" })
+            </div>
+
+            <div style="display:flex; gap:10px; margin-top:8px;">
+                <button type="submit" class="btn-principal">Cambiar contrase&ntilde;a</button>
+                <a href="@Url.Action("Index","Perfil")" class="btn-secundario">Cancelar</a>
+            </div>
+        }
+    </div>
+</div>

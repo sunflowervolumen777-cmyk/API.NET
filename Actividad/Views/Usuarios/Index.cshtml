@@ -1,0 +1,67 @@
+﻿@model IEnumerable<Actividad.Models.Usuario>
+@{
+    ViewBag.Title = "Gestión de Usuarios";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contenedor-soporte">
+    @if (TempData["Exito"] != null)
+    {
+        <div class="alert alert-success">@TempData["Exito"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <div class="tarjeta">
+        <h2>Gesti&oacute;n de Usuarios</h2>
+        <p class="descripcion">Administre los usuarios registrados en el sistema.</p>
+
+        <div class="tabla-wrapper">
+            <table class="tabla">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Usuario</th>
+                        <th>Correo</th>
+                        <th>Rol</th>
+                        <th>Estado</th>
+                        <th>Registro</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var u in Model)
+                    {
+                        <tr>
+                            <td>@u.Id</td>
+                            <td>@u.NombreCompleto</td>
+                            <td>@u.NombreUsuario</td>
+                            <td>@u.Correo</td>
+                            <td><span class="badge badge-gris">@u.NombreRol</span></td>
+                            <td>
+                                <span class="badge @(u.Estado ? "badge-verde" : "badge-gris")">
+                                    @(u.Estado ? "Activo" : "Inactivo")
+                                </span>
+                            </td>
+                            <td>@u.FechaRegistro.ToString("dd-MM-yyyy")</td>
+                            <td>
+                                @using (Html.BeginForm("CambiarEstado", "Usuarios", FormMethod.Post, new { style = "display:inline" }))
+                                {
+                                    @Html.AntiForgeryToken()
+                                    <input type="hidden" name="id" value="@u.Id" />
+                                    <input type="hidden" name="activo" value="@(!u.Estado ? "true" : "false")" />
+                                    <button type="submit" class="btn-accion @(u.Estado ? "btn-eliminar" : "btn-editar")">
+                                        @(u.Estado ? "Desactivar" : "Activar")
+                                    </button>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

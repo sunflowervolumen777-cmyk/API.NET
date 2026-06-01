@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - TechHelp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="@Url.Content("~/Content/solicitudes.css")" rel="stylesheet" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar-dark" style="background-color:#1a3a5c;">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="@Url.Action("Crear","Solicitud")">
+                TechHelp Soluciones TI
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navMenu" aria-expanded="false" aria-label="Menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav flex-grow-1">
+                    @if (Session["UsuarioId"] != null)
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Crear","Solicitud")" id="btnSolicitudes">Solicitudes</a>
+                        </li>
+                        if (Session["UsuarioRol"] != null && Session["UsuarioRol"].ToString() == "Administrador")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" href="@Url.Action("Index","Usuarios")">Usuarios</a>
+                            </li>
+                        }
+                    }
+                </ul>
+                <ul class="navbar-nav">
+                    @if (Session["UsuarioId"] != null)
+                    {
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navUsuario"
+                               role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                @Session["UsuarioNombre"]
+                                <span class="badge bg-secondary ms-1">@Session["UsuarioRol"]</span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navUsuario">
+                                <li><a href="@Url.Action("Index","Perfil")" class="dropdown-item">Mi Perfil</a></li>
+                                <li><a href="@Url.Action("CambiarClave","Perfil")" class="dropdown-item">Cambiar Contrase&ntilde;a</a></li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><a href="@Url.Action("Logout","Auth")" class="dropdown-item text-danger">Cerrar Sesi&oacute;n</a></li>
+                            </ul>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a href="@Url.Action("Login","Auth")" class="nav-link">Iniciar Sesi&oacute;n</a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container body-content" style="padding-top:1.5rem;">
+        @RenderBody()
+        <hr />
+        <footer class="text-center text-muted" style="font-size:.85rem; padding-bottom:1rem;">
+            &copy; @DateTime.Now.Year - TechHelp Soluciones TI
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        var btnSolicitudes = document.getElementById('btnSolicitudes');
+        if (btnSolicitudes) {
+            btnSolicitudes.addEventListener('click', function (e) {
+                var historial = document.getElementById('historial');
+                if (historial) {
+                    e.preventDefault();
+                    historial.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        }
+    </script>
+
+    @RenderSection("scripts", required: false)
+</body>
+</html>

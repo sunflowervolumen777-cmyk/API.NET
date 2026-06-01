@@ -1,0 +1,68 @@
+﻿@model Actividad.Models.RegisterViewModel
+@{
+    ViewBag.Title = "Registro";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div style="min-height:80vh; display:flex; align-items:center; justify-content:center;">
+    <div style="background:#fff; border-radius:12px; box-shadow:0 4px 24px rgba(0,0,0,.12); padding:2.5rem 2rem; width:100%; max-width:440px;">
+
+        <div style="text-align:center; margin-bottom:1.5rem;">
+            <h2 style="color:#1a3a5c;">&#128100; Crear cuenta</h2>
+            <p style="color:#666; font-size:.9rem; margin:0;">TechHelp Soluciones TI</p>
+        </div>
+
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="mensaje error" style="display:block; margin-bottom:16px;">
+                @Html.ValidationSummary(true)
+            </div>
+        }
+
+        @using (Html.BeginForm("Register", "Auth", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="grupo">
+                <label>Nombre completo *</label>
+                @Html.TextBoxFor(m => m.NombreCompleto, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.NombreCompleto, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="grupo">
+                <label>Nombre de usuario *</label>
+                @Html.TextBoxFor(m => m.NombreUsuario, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.NombreUsuario, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="grupo">
+                <label>Correo *</label>
+                @Html.TextBoxFor(m => m.Correo, new { @class = "form-control", type = "email" })
+                @Html.ValidationMessageFor(m => m.Correo, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="grupo">
+                <label>Contrase&ntilde;a * (m&iacute;n. 6 caracteres)</label>
+                @Html.PasswordFor(m => m.Contrasena, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.Contrasena, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="grupo">
+                <label>Confirmar contrase&ntilde;a *</label>
+                @Html.PasswordFor(m => m.ConfirmarContrasena, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.ConfirmarContrasena, "", new { @class = "text-danger small" })
+            </div>
+
+            <button type="submit" class="btn-principal" style="width:100%; margin-top:8px;">
+                Crear cuenta
+            </button>
+        }
+
+        <div style="text-align:center; margin-top:1.2rem; font-size:.9rem; color:#555;">
+            &iquest;Ya tienes cuenta?
+            <a href="@Url.Action("Login","Auth")" style="color:#1a3a5c; font-weight:bold;">
+                Inicia sesi&oacute;n
+            </a>
+        </div>
+    </div>
+</div>

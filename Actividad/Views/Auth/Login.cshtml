@@ -1,0 +1,55 @@
+@model Actividad.Models.LoginViewModel
+@{
+    ViewBag.Title = "Iniciar Sesion";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div style="min-height:80vh; display:flex; align-items:center; justify-content:center;">
+    <div style="background:#fff; border-radius:12px; box-shadow:0 4px 24px rgba(0,0,0,.12); padding:2.5rem 2rem; width:100%; max-width:420px;">
+
+        <div style="text-align:center; margin-bottom:1.8rem;">
+            <h2 style="color:#1a3a5c; font-size:1.4rem; margin:0;">&#9874; TechHelp Soluciones TI</h2>
+            <p style="color:#666; font-size:.9rem; margin:.4rem 0 0;">Sistema de Solicitudes de Soporte</p>
+        </div>
+
+        @if (!ViewData.ModelState.IsValid && ViewData.ModelState.Values.Any(v => v.Errors.Count > 0))
+        {
+            <div class="mensaje error" style="display:block; margin-bottom:16px;">
+                @Html.ValidationSummary(true)
+            </div>
+        }
+
+        @using (Html.BeginForm("Login", "Auth", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="grupo">
+                <label>Usuario o correo</label>
+                @Html.TextBoxFor(m => m.NombreUsuario, new { @class = "form-control", placeholder = "Ingrese su usuario o correo" })
+                @Html.ValidationMessageFor(m => m.NombreUsuario, "", new { @class = "text-danger small" })
+            </div>
+
+            <div class="grupo">
+                <label>Contrase&ntilde;a</label>
+                @Html.PasswordFor(m => m.Clave, new { @class = "form-control", placeholder = "Ingrese su contrase\u00f1a" })
+                @Html.ValidationMessageFor(m => m.Clave, "", new { @class = "text-danger small" })
+            </div>
+
+            <button type="submit" class="btn-principal" style="width:100%; margin-top:8px;">
+                Iniciar sesi&oacute;n
+            </button>
+        }
+
+        <div style="text-align:center; margin-top:1.2rem; font-size:.9rem; color:#555;">
+            &iquest;No tienes cuenta?
+            <a href="@Url.Action("Register","Auth")" style="color:#27ae60; font-weight:bold;">
+                Reg&iacute;strate aqu&iacute;
+            </a>
+        </div>
+
+        <p style="text-align:center; margin-top:1rem; font-size:.82rem; color:#888; background:#f1f5f9; border-radius:8px; padding:.6rem 1rem;">
+            Credenciales de prueba: <strong>admin@techhelp.cl</strong> / <strong>Admin123</strong>
+        </p>
+
+    </div>
+</div>
